@@ -19,3 +19,4 @@ A documentação ainda é bem pobre pois tempo não é algo que disponho de muit
   Com o passar do tempo eu troquei a biblioteca base de comunicação com o banco de dados por UniDAC e mantenho em um repositório privado, mas seguindo a sugestão de um amigo estou publicando a versão que tem a Zeos Lib como base de conexão.
 
   
+Duvidas ou comentários conofresilva@gmail.com
